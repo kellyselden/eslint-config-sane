@@ -39,7 +39,7 @@
   },
   "overrides": {
     "eslint-config-sane-node": {
-      "eslint-config-sane": "file:."
+      "eslint-config-sane": "file:../.."
     }
   }
 }
