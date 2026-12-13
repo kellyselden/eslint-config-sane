@@ -1,11 +1,9 @@
-'use strict';
-
-const {
+import {
   defineConfig,
-} = require('eslint/config');
+} from 'eslint/config';
 
-const saneNode = require('eslint-config-sane-node');
+import saneNode from 'eslint-config-sane-node';
 
-module.exports = defineConfig([
+export default defineConfig([
   saneNode,
 ]);

@@ -1,14 +1,12 @@
-'use strict';
-
-const {
+import {
   defineConfig,
   globalIgnores,
-} = require('@eslint/config-helpers');
+} from '@eslint/config-helpers';
 
-const preferLet = require('eslint-plugin-prefer-let');
-const js = require('@eslint/js');
+import preferLet from 'eslint-plugin-prefer-let';
+import js from '@eslint/js';
 
-module.exports = defineConfig([
+export default defineConfig([
   js.configs.recommended,
   {
     files: [
