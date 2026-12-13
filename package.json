@@ -1,6 +1,6 @@
 {
   "name": "eslint-config-sane",
-  "version": "5.5.0",
+  "version": "6.0.0",
   "description": "A sane JavaScript style",
   "keywords": [
     "eslint",
