@@ -33,7 +33,7 @@
     "@kellyselden/node-template": "7.8.0",
     "eslint": "^9.34.0",
     "eslint-config-sane-node": "^8.0.0",
-    "standard-node-template": "8.0.0"
+    "standard-node-template": "8.1.0"
   },
   "engines": {
     "node": ">=22.11"
