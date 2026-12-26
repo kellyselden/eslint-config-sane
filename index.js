@@ -15,7 +15,7 @@ export default defineConfig([
       '**/*.mjs',
     ],
     languageOptions: {
-      ecmaVersion: 2022,
+      ecmaVersion: 2025,
     },
     plugins: {
       'prefer-let': preferLet,
