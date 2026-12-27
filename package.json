@@ -30,7 +30,7 @@
     "eslint-plugin-prefer-let": "^4.0.0"
   },
   "devDependencies": {
-    "@kellyselden/node-template": "7.8.0",
+    "@kellyselden/node-template": "7.10.0",
     "eslint": "^9.34.0",
     "eslint-config-sane-node": "^8.0.0",
     "standard-node-template": "8.0.0"
